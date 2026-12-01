@@ -1,0 +1,35 @@
+# Environnements Python et caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Index, sorties et caches de modèles générés localement
+data/embeddings/
+outputs/
+.cache/
+models/**/checkpoint-*/
+*.log
+
+# Modèles SciBERT fine-tunés (≈ 420 Mo chacun, trop lourds pour GitHub)
+# Les régénérer avec src/classification/train_scibert.py et train_relation_classifier.py
+models/
+
+# Données personnelles
+data/raw/CV_*.pdf
+
+# Éditeur
+.vscode/
+.DS_Store
+
+# Jeu de données SciER (dépôt Git externe, à cloner séparément)
+data/relation_extraction/SciER/

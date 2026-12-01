@@ -1,0 +1,23 @@
+# NLP, modèles Transformer et classification
+torch>=2.0
+transformers>=4.40
+sentence-transformers>=3.0
+sentencepiece>=0.1.99
+gliner>=0.2
+spacy>=3.7
+scikit-learn>=1.4
+datasets>=2.19
+pandas>=2.0
+numpy>=1.26
+
+# RAG, index et documents
+chromadb>=0.5
+rank-bm25>=0.2.2
+PyMuPDF>=1.24
+requests>=2.31
+rouge-score>=0.1.2
+streamlit>=1.30
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+ollama>=0.3

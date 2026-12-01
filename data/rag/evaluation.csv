@@ -1,0 +1,10 @@
+question,expected_answer,expected_source,expected_page,answerable
+"Combien de mots contient le corpus biomed-fr ?","413 millions de mots","CamemBERT-bio_TALN_2023.pdf",4,oui
+"Quelle architecture est utilisée par les modèles Jargon ?","LinFormer","Jargon_TALN_2024.pdf",2,oui
+"Quelles tâches en français ont servi à évaluer FlauBERT ?","classification de textes|texte classifié; paraphrase; inférence en langage naturel|inference en langage naturel; analyse syntaxique; désambiguïsation automatique","2020.jeptalnrecital-taln.26.pdf",1,oui
+"Quelle était la consommation électrique du supercalculateur Jean Zay ?","L'information n'est pas disponible dans le document.",,,non
+"Quelle quantité de données du web a donné des résultats aussi bons que 138 Go ?","4 GB de données|4 Go de données","CamemBERT-bio_TALN_2023.pdf",4,oui
+"Selon l’article de 2020 sur la taille et l’hétérogénéité, quelles données sont préférables ?","données à haute variabilité","CamemBERT_taille_corpus_TALN_2020.pdf",1,oui
+"Quelle est la taille du corpus FlauBERT après prétraitement ?","71 GB","2020.jeptalnrecital-taln.26.pdf",3,oui
+"Quel objectif de pré-entraînement FlauBERT utilise-t-il ?","MLM","2020.jeptalnrecital-taln.26.pdf",3,oui
+"Combien de pas de pré-entraînement ont été réalisés pour CamemBERT-bio ?","50 000","CamemBERT-bio_TALN_2023.pdf",5,oui

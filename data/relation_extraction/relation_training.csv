@@ -1,0 +1,9 @@
+phrase,entite1,entite2,relation
+"Dans cet article, nous présentons et partageons FlauBERT, un ensemble de modèles appris sur un corpus français hétérogène et de taille importante.",FlauBERT,corpus français,TRAINED_ON
+"FlauBERT surpasse le modèle multilingue mBERT dans plusieurs tâches.",FlauBERT,mBERT,OUTPERFORMS
+"Par exemple, ELMo (Peters et al., 2018, ELMo) existe pour le portugais.",ELMo,portugais,AVAILABLE_IN_LANGUAGE
+"Nous proposons aussi un référentiel d’évaluation nommé FLUE (French Language Understanding Evaluation) similaire au benchmark GLUE (Wang et al., 2018) pour l’anglais.",FLUE,GLUE,SIMILAR_TO
+"FlauBERT, un modèle BERT pour le français.",FlauBERT,BERT,BASED_ON
+"Nous comparons les performances de FlauBERT avec BERT multilingue (mBERT) sur toutes les tâches.",FlauBERT,mBERT,COMPARED_WITH
+"Nous comparons les performances de FlauBERT avec CamemBERT sur toutes les tâches.",FlauBERT,CamemBERT,COMPARED_WITH
+"Nous présentons les résultats de FlauBERT sur le référentiel d’évaluation FLUE.",FlauBERT,FLUE,EVALUATED_ON
