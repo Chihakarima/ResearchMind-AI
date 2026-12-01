@@ -142,9 +142,3 @@ Copie `data/ner/evaluation_template.csv` vers `data/ner/evaluation.csv`. Pour ch
 ```powershell
 python evaluation\evaluate_ner.py --output outputs\ner\predictions.csv
 ```
-
-## Formulation CV
-
-**ResearchMind AI — NLP scientifique et RAG** — Développement d’un outil Python avec interfaces Streamlit et FastAPI pour interroger et analyser des articles scientifiques. Pipeline RAG combinant recherche BM25, embeddings multilingues, ChromaDB et réordonnancement Cross-Encoder Transformer ; génération locale avec Ollama et références aux pages sources. Module de résumé structuré (Mistral via Ollama) avec évaluateur ROUGE, classification SciBERT, extraction d’entités GLiNER et de relations mREBEL.
-
-Les interfaces fonctionnent localement ; le déploiement reste à construire. Évalue les performances des modules NLP avant de revendiquer une qualité mesurée.
