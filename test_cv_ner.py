@@ -3,7 +3,7 @@ from src.preprocessing.pdf_extractor import extract_text_from_pdf
 from src.ner.scientific_ner import extract_scientific_entities, display_entities
 
 # 1. Extraire le texte du CV
-pdf_path = r"C:\Users\karim\Downloads\CV_Karima_Chiha.pdf"
+pdf_path = "data/raw/exemple_cv.pdf"  # chemin vers le CV à analyser
 
 pages = extract_text_from_pdf(pdf_path)
 
