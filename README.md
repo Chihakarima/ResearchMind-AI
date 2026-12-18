@@ -142,3 +142,12 @@ Copie `data/ner/evaluation_template.csv` vers `data/ner/evaluation.csv`. Pour ch
 ```powershell
 python evaluation\evaluate_ner.py --output outputs\ner\predictions.csv
 ```
+
+## Scripts de test manuels
+
+Les anciens fichiers `test_*.py` de la racine sont des scripts d'essai (ils chargent des modèles et lisent `data/`). Ils sont maintenant dans `scripts/` et se lancent depuis la racine du dépôt :
+
+```bash
+python -m scripts.pdf
+python -m scripts.chunking
+```
